@@ -1,5 +1,5 @@
-# Last Update: 2026-11-28 12:36:57 CST
-# Total Rules: 1964
+# Last Update: 2026-11-29 11:34:51 CST
+# Total Rules: 1968
 .gcr.io
 ghp.ci
 .k8s.io
@@ -219,6 +219,7 @@ mirrors.up.pt
 repo.xtom.com
 repository.su
 .s3.yandex.net
+.sbcmirror.org
 sft.if.usp.br
 ubuntu.dts.mg
 ubuntu.nic.cz
@@ -342,6 +343,7 @@ apache.hippo.nl
 apache.is.co.za
 apache.saix.net
 apache.uvigo.es
+apt.armbian.com
 apt.izzysoft.de
 c.1password.com
 cdn.altstore.io
@@ -464,6 +466,7 @@ archlinux.nic.cz
 .artifacts.ui.com
 aus5.mozilla.org
 b2.mcarchive.net
+beta.armbian.com
 boot.netboot.xyz
 cdimage.kali.org
 .cdn.blizzard.com
@@ -796,6 +799,7 @@ ftp.tu-chemnitz.de
 .ftp2.de.debian.org
 ftpmirror.your.org
 ftpserv.tudelft.nl
+github.armbian.com
 index.rubygems.org
 maven.fabricmc.net
 maven.is-quite.gay

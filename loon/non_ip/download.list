@@ -1,4 +1,4 @@
-# Last Update: 2026-11-28 12:36:57 CST
+# Last Update: 2026-11-29 11:34:51 CST
 # Total Rules: 9
 URL-REGEX,^http://(.+)\.gvt\d\.com/edgedl
 AND,((DOMAIN-KEYWORD,download),(DOMAIN-SUFFIX,mediafire.com))
