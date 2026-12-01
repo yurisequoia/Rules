@@ -1,5 +1,6 @@
-# Last Update: 2026-11-30 12:00:26 CST
-# Total Rules: 1968
+# Last Update: 2026-12-01 19:36:19 CST
+# Total Rules: 1970
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,gcr.io
 DOMAIN,ghp.ci
 DOMAIN-SUFFIX,k8s.io
@@ -870,6 +871,7 @@ DOMAIN,pkg.cloudflare.com
 DOMAIN,pkgs.tailscale.com
 DOMAIN,registry.npmjs.com
 DOMAIN,registry.npmjs.org
+DOMAIN,releases.astral.sh
 DOMAIN,repo.ialab.dsu.edu
 DOMAIN,repo.sleeping.town
 DOMAIN,repo2.shinjiru.com

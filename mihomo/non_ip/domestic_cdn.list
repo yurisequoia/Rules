@@ -1,5 +1,8 @@
-# Last Update: 2026-11-30 12:00:26 CST
-# Total Rules: 21
+# Last Update: 2026-12-01 19:36:19 CST
+# Total Rules: 35
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,tbcdn.cn
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,qhimg.com
@@ -11,13 +14,24 @@ DOMAIN-SUFFIX,qhres2.com
 DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,biliimg.com
 DOMAIN-SUFFIX,sinaimg.com
+DOMAIN,c.weixin.com
+DOMAIN-SUFFIX,video.qq.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,music.126.net
+DOMAIN,www.weixin.com
+DOMAIN-SUFFIX,res.netease.com
 DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,cloud.tencent.com
+DOMAIN-SUFFIX,fp.ps.netease.com
 DOMAIN,app.jianguoyun.com
 DOMAIN,time.xtracloud.net
 DOMAIN,comet.jianguoyun.com
+DOMAIN,longcloud.weixin.com
+DOMAIN,shortcloud.weixin.com
 DOMAIN,registry.npmmirror.com
+DOMAIN,szilinklong.weixin.com
+DOMAIN,szilinkshort.weixin.com
 DOMAIN-SUFFIX,tx-safety-video.acfun.cn
 DOMAIN-SUFFIX,ali-safety-video.acfun.cn
+DOMAIN,mediastatic.tencent-cloud.com
 DOMAIN-WILDCARD,qhimgs?.com

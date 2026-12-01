@@ -1,5 +1,6 @@
-# Last Update: 2026-11-30 12:00:26 CST
-# Total Rules: 59
+# Last Update: 2026-12-01 19:36:19 CST
+# Total Rules: 61
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,ai.com
@@ -19,6 +20,7 @@ DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN,claude.site
 DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN,ai.google.dev
