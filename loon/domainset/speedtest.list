@@ -1,5 +1,5 @@
-# Last Update: 2026-12-01 19:36:19 CST
-# Total Rules: 3513
+# Last Update: 2026-12-03 02:03:21 CST
+# Total Rules: 3516
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,fast.com
 DOMAIN,fastme.ir
@@ -2302,6 +2302,7 @@ DOMAIN,172673828273027382738738.de
 DOMAIN,ab-jlh-ookla01.air-band.net
 DOMAIN,ab-thn-ookla01.air-band.net
 DOMAIN,alln-ks-st.highlinefast.com
+DOMAIN,ams.speedtest.flavius.cloud
 DOMAIN,awaelisp.premiumtechiot.com
 DOMAIN,ber.wsqm.telekom-dienste.de
 DOMAIN,ca00svp-speed11.svc.tds.net
@@ -2593,6 +2594,7 @@ DOMAIN,speedtest.isppapagaio.com.br
 DOMAIN,speedtest.la2.gigabitnow.com
 DOMAIN,speedtest.lax.hivelocity.net
 DOMAIN,speedtest.ld7.fdcservers.net
+DOMAIN,speedtest.lilypawdigital.net
 DOMAIN,speedtest.mad.fdcservers.net
 DOMAIN,speedtest.mia.fdcservers.net
 DOMAIN,speedtest.newberlinfiber.net
@@ -3171,6 +3173,7 @@ DOMAIN,ookla.jgainterlinktelecom.com.br
 DOMAIN,ooklaspeedtest.wilcowireless.com
 DOMAIN,pri-r450-speedtest.metrocomm.com
 DOMAIN,puteaux3.d2m.c2d.liveservices.fr
+DOMAIN,qoeookla-albq-01.sys.comcast.net
 DOMAIN,qoeookla-mimi-01.sys.comcast.net
 DOMAIN,qoeookla-ncst-01.sys.comcast.net
 DOMAIN,qoeookla-rmnd-01.sys.comcast.net

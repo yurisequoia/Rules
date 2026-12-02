@@ -1,5 +1,5 @@
-# Last Update: 2026-12-01 19:36:19 CST
-# Total Rules: 4697
+# Last Update: 2026-12-03 02:03:21 CST
+# Total Rules: 4699
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,0x0.st
 DOMAIN,eep.io
@@ -1883,6 +1883,7 @@ DOMAIN,f.convertkit.com
 DOMAIN-SUFFIX,fakestoreapi.com
 DOMAIN,fast.appcues.com
 DOMAIN,fdn.gsmarena.com
+DOMAIN,file-paa.zoom.us
 DOMAIN-SUFFIX,files.bbci.co.uk
 DOMAIN-SUFFIX,files.gitbook.io
 DOMAIN,files.stripe.com
@@ -1929,6 +1930,7 @@ DOMAIN,images2.vudu.com
 DOMAIN-SUFFIX,img-dpreview.com
 DOMAIN,img.adspower.net
 DOMAIN,img.badgesize.io
+DOMAIN,img.cf.47news.jp
 DOMAIN,img.connatix.com
 DOMAIN,img.highporn.net
 DOMAIN,img.informer.com

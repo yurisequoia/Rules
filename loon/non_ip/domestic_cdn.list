@@ -1,9 +1,10 @@
-# Last Update: 2026-12-01 19:36:19 CST
-# Total Rules: 35
+# Last Update: 2026-12-03 02:03:21 CST
+# Total Rules: 44
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,tbcdn.cn
+DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,qhimg.com
 DOMAIN-SUFFIX,qhres.com
@@ -18,7 +19,15 @@ DOMAIN,c.weixin.com
 DOMAIN-SUFFIX,video.qq.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,music.126.net
+DOMAIN,ntp.aliyun.com
 DOMAIN,www.weixin.com
+DOMAIN,ntp1.aliyun.com
+DOMAIN,ntp2.aliyun.com
+DOMAIN,ntp3.aliyun.com
+DOMAIN,ntp4.aliyun.com
+DOMAIN,ntp5.aliyun.com
+DOMAIN,ntp6.aliyun.com
+DOMAIN,ntp7.aliyun.com
 DOMAIN-SUFFIX,res.netease.com
 DOMAIN-SUFFIX,alipayobjects.com
 DOMAIN-SUFFIX,cloud.tencent.com

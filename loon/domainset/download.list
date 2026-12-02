@@ -1,5 +1,5 @@
-# Last Update: 2026-12-01 19:36:19 CST
-# Total Rules: 1970
+# Last Update: 2026-12-03 02:03:21 CST
+# Total Rules: 1971
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,gcr.io
 DOMAIN,ghp.ci
@@ -364,6 +364,7 @@ DOMAIN,dl.circleci.com
 DOMAIN,dl.l.google.com
 DOMAIN,dl.snipaste.com
 DOMAIN,dl.vanadium.app
+DOMAIN,download.cue.im
 DOMAIN,dw.uptodown.net
 DOMAIN-SUFFIX,dyn.riotcdn.net
 DOMAIN-SUFFIX,edge.kernel.org
