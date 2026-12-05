@@ -1,5 +1,5 @@
-# Last Update: 2026-12-04 19:28:16 CST
-# Total Rules: 3516
+# Last Update: 2026-12-05 12:09:00 CST
+# Total Rules: 3523
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,fast.com
 DOMAIN,fastme.ir
@@ -186,8 +186,11 @@ DOMAIN,st3.rocketway.it
 DOMAIN,teste.mov.pro.br
 DOMAIN,77.testdebit.info
 DOMAIN,7starinternet.com
+DOMAIN,dus-rtr1.guwin.us
+DOMAIN,iad-rtr1.guwin.us
 DOMAIN,iperf.gakijken.nl
 DOMAIN,kami.smartone.com
+DOMAIN,lon-rtr1.guwin.us
 DOMAIN,mirror.nforce.com
 DOMAIN,mns.i-systems.com
 DOMAIN,nico2004canada.de
@@ -286,6 +289,7 @@ DOMAIN,teste.i9va.net.br
 DOMAIN,tnookla.tn.edu.tw
 DOMAIN,two.speed.airc.it
 DOMAIN,vitesse.cogeco.ca
+DOMAIN,waw-rtr1.guwin.us
 DOMAIN,wrlcc.synology.me
 DOMAIN,www.librespeed.fi
 DOMAIN,ch1.chtm.hinet.net
@@ -300,6 +304,7 @@ DOMAIN,fetyl1.seed.net.tw
 DOMAIN,fetzl1.seed.net.tw
 DOMAIN,hc1.chtm.hinet.net
 DOMAIN,hk.mymonitor.space
+DOMAIN,ixr01.ams.guwin.us
 DOMAIN,kh1.chtm.hinet.net
 DOMAIN-SUFFIX,measurementlab.net
 DOMAIN,one.speed.c4g7.com
@@ -2163,6 +2168,7 @@ DOMAIN,speedtest.cloudinet.com.br
 DOMAIN,speedtest.cmltelephone.com
 DOMAIN,speedtest.cns-internet.com
 DOMAIN,speedtest.cyberline.com.br
+DOMAIN,speedtest.dallas.xiber.net
 DOMAIN,speedtest.de.senko.network
 DOMAIN,speedtest.dsgroupmedia.com
 DOMAIN,speedtest.ed.shawcable.net
@@ -2601,6 +2607,7 @@ DOMAIN,speedtest.newberlinfiber.net
 DOMAIN,speedtest.nl1.mirhosting.net
 DOMAIN,speedtest.nl3.mirhosting.net
 DOMAIN,speedtest.novateldigital.com
+DOMAIN,speedtest.novatelekom.com.tr
 DOMAIN,speedtest.ollatelecom.com.br
 DOMAIN,speedtest.optyxbroadband.com
 DOMAIN,speedtest.provedoracesso.net

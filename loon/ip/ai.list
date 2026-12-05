@@ -1,5 +1,5 @@
-# Last Update: 2026-12-04 19:28:16 CST
-# Total Rules: 575
+# Last Update: 2026-12-05 12:09:00 CST
+# Total Rules: 577
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,4.150.28.152/32,no-resolve
 IP-CIDR,4.150.48.254/32,no-resolve
@@ -75,6 +75,7 @@ IP-CIDR,13.71.93.12/32,no-resolve
 IP-CIDR,13.78.35.240/32,no-resolve
 IP-CIDR,13.78.198.12/32,no-resolve
 IP-CIDR,13.87.67.156/32,no-resolve
+IP-CIDR,20.3.97.14/32,no-resolve
 IP-CIDR,20.9.6.44/32,no-resolve
 IP-CIDR,20.9.39.246/32,no-resolve
 IP-CIDR,20.9.65.240/32,no-resolve
@@ -514,6 +515,7 @@ IP-CIDR,172.132.24.11/32,no-resolve
 IP-CIDR,172.166.108.88/32,no-resolve
 IP-CIDR,172.167.99.101/32,no-resolve
 IP-CIDR,172.169.250.133/32,no-resolve
+IP-CIDR,172.171.96.166/32,no-resolve
 IP-CIDR,172.172.179.197/32,no-resolve
 IP-CIDR,172.173.91.17/32,no-resolve
 IP-CIDR,172.176.115.233/32,no-resolve
