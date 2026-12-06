@@ -1,5 +1,5 @@
-# Last Update: 2026-12-05 12:09:00 CST
-# Total Rules: 3523
+# Last Update: 2026-12-06 11:44:33 CST
+# Total Rules: 3526
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,fast.com
 DOMAIN,fastme.ir
@@ -843,6 +843,7 @@ DOMAIN,yk-netspeed.nwtel.ca
 DOMAIN,40gspeedtest.mnsi.net
 DOMAIN,armageddon.uvensys.de
 DOMAIN,aus-nperf.verizon.net
+DOMAIN,cellular-st.pttnz.com
 DOMAIN,d-pcommunications.com
 DOMAIN,dallas1.cabospeed.com
 DOMAIN,duncan1.cabospeed.com
@@ -1376,6 +1377,7 @@ DOMAIN,dalspeedtest.rtatel.com
 DOMAIN,denizli.verinomidns.com
 DOMAIN,dgtookla01.fibering.com
 DOMAIN,fast.blackbearfiber.com
+DOMAIN,gigagpon.giganet.com.tr
 DOMAIN,h1speedtest.htelecom.es
 DOMAIN,hasanspts.hascoding.com
 DOMAIN,hizaydin.durunet.com.tr
@@ -2337,6 +2339,7 @@ DOMAIN,msk.speedtest.reynard.cloud
 DOMAIN,mspeedtest.linkceara.com.br
 DOMAIN,nets-mad01.servihosting.net
 DOMAIN,ny00svp-speed11.svc.tds.net
+DOMAIN,nyc.speedtest.flavius.cloud
 DOMAIN,ookla.mci-1.serverforge.org
 DOMAIN,ooklaspeedtest.as198053.net
 DOMAIN,ord-cos1-ookla-1.99.network
