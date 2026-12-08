@@ -1,5 +1,5 @@
-# Last Update: 2026-12-07 12:05:53 CST
-# Total Rules: 3526
+# Last Update: 2026-12-08 16:03:58 CST
+# Total Rules: 3529
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,fast.com
 DOMAIN,fastme.ir
@@ -191,6 +191,7 @@ DOMAIN,iad-rtr1.guwin.us
 DOMAIN,iperf.gakijken.nl
 DOMAIN,kami.smartone.com
 DOMAIN,lon-rtr1.guwin.us
+DOMAIN,mci-rtr1.guwin.us
 DOMAIN,mirror.nforce.com
 DOMAIN,mns.i-systems.com
 DOMAIN,nico2004canada.de
@@ -1885,6 +1886,7 @@ DOMAIN,ookla-ks.mercuryfiber.com
 DOMAIN-SUFFIX,ookla-speedtests.e2ro.com
 DOMAIN,ookla.la.ca.sharktech.net
 DOMAIN,ookla.oriontelecom.com.br
+DOMAIN,ookla.services.proxad.net
 DOMAIN,ookla1.1und1-mobilfunk.de
 DOMAIN,ookla2.1und1-mobilfunk.de
 DOMAIN,ookla3.1und1-mobilfunk.de
@@ -2466,6 +2468,7 @@ DOMAIN,speedtesthost.sasknet.sk.ca
 DOMAIN,speedtestla.gethotwired.com
 DOMAIN,speedtestlon.telefonica.com
 DOMAIN,srv12.mtlcx03.fibrenoire.ca
+DOMAIN,st02.speedtest.techminds.ca
 DOMAIN,stbarriewireless.rogers.com
 DOMAIN,stbowmanville.netcrawler.ca
 DOMAIN,stguelphwireless.rogers.com

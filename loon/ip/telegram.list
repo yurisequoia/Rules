@@ -1,4 +1,4 @@
-# Last Update: 2026-12-07 12:05:53 CST
+# Last Update: 2026-12-08 16:03:58 CST
 # Total Rules: 14
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
