@@ -1,5 +1,5 @@
-# Last Update: 2026-12-08 16:03:58 CST
-# Total Rules: 3529
+# Last Update: 2026-12-09 15:32:47 CST
+# Total Rules: 3547
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,fast.com
 DOMAIN,fastme.ir
@@ -465,6 +465,7 @@ DOMAIN,sp1.sellnett.com.br
 DOMAIN,sp1.snsinternet.com
 DOMAIN,sp1.suprinet.net.br
 DOMAIN,sp2.clouddesktop.in
+DOMAIN,speed.ambalanet.com
 DOMAIN,speed.datahouse.net
 DOMAIN,speed.fs-it.systems
 DOMAIN,speed.malang.net.in
@@ -2469,6 +2470,22 @@ DOMAIN,speedtestla.gethotwired.com
 DOMAIN,speedtestlon.telefonica.com
 DOMAIN,srv12.mtlcx03.fibrenoire.ca
 DOMAIN,st02.speedtest.techminds.ca
+DOMAIN,st03.speedtest.techminds.ca
+DOMAIN,st05.speedtest.techminds.ca
+DOMAIN,st07.speedtest.techminds.ca
+DOMAIN,st09.speedtest.techminds.ca
+DOMAIN,st12.speedtest.techminds.ca
+DOMAIN,st13.speedtest.techminds.ca
+DOMAIN,st14.speedtest.techminds.ca
+DOMAIN,st15.speedtest.techminds.ca
+DOMAIN,st17.speedtest.techminds.ca
+DOMAIN,st22.speedtest.techminds.ca
+DOMAIN,st24.speedtest.techminds.ca
+DOMAIN,st32.speedtest.techminds.ca
+DOMAIN,st33.speedtest.techminds.ca
+DOMAIN,st35.speedtest.techminds.ca
+DOMAIN,st36.speedtest.techminds.ca
+DOMAIN,st37.speedtest.techminds.ca
 DOMAIN,stbarriewireless.rogers.com
 DOMAIN,stbowmanville.netcrawler.ca
 DOMAIN,stguelphwireless.rogers.com
@@ -2937,6 +2954,7 @@ DOMAIN,speedtest.accessoninternet.com
 DOMAIN,speedtest.ade01.launtel.net.au
 DOMAIN,speedtest.amazonasfiber.com.br
 DOMAIN,speedtest.amazontelecom.com.br
+DOMAIN,speedtest.ash.rolltide.network
 DOMAIN,speedtest.atl1.jmfnetworks.net
 DOMAIN,speedtest.belmontcountygig.com
 DOMAIN,speedtest.bigventuresmedia.com
