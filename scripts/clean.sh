@@ -11,9 +11,27 @@ fi
 FILE="$1"
 
 awk '
-    /^#/                              { next }
-    tolower($0) ~ /(5ukk4w|sukkaw)/   { next }
-    /-ruleset\.skk\.moe$/             { next }
-    /^[[:space:]]*$/                  { next }
+    # SukkaW/Surge Build/constants/description.ts defines the marker used in
+    # bare domain lists and DOMAIN rules. Match the full signature after
+    # normalizing its historical digit substitutions and separators.
+    function is_upstream_marker(line) {
+        line = tolower(line)
+        sub(/^[[:space:]]*(domain[[:space:]]*,[[:space:]]*)?/, "", line)
+        if (!sub(/\.skk\.moe\.?[[:space:]]*$/, "", line)) {
+            return 0
+        }
+
+        gsub(/1/, "i", line)
+        gsub(/3/, "e", line)
+        gsub(/4/, "a", line)
+        gsub(/5/, "s", line)
+        gsub(/7/, "t", line)
+        gsub(/[._-]+/, "_", line)
+        return line ~ /^this_ruleset_is_made_by_sukkaw(_ruleset)?$/
+    }
+
+    /^#/                     { next }
+    /^[[:space:]]*$/         { next }
+    is_upstream_marker($0)   { next }
     !seen[$0]++
 ' "$FILE" > "${FILE}.tmp" && mv "${FILE}.tmp" "$FILE"
