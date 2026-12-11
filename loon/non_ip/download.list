@@ -1,12 +1,13 @@
-# Last Update: 2026-12-10 19:10:07 CST
-# Total Rules: 10
+# Last Update: 2026-12-11 15:09:53 CST
+# Total Rules: 11
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN-WILDCARD,download*.mediafire.com
+DOMAIN-WILDCARD,ftp.??.debian.org
+DOMAIN-WILDCARD,ftp.??.freebsd.org
+DOMAIN-WILDCARD,s3.*.backblazeb2.com
+DOMAIN-WILDCARD,*.s3.*.backblazeb2.com
+DOMAIN-WILDCARD,cdn-*.comaps.app
+DOMAIN-WILDCARD,cdn-*.comaps.tech
+DOMAIN-WILDCARD,cdn-*.organicmaps.app
+DOMAIN-WILDCARD,dl-*.mypikpak.com
 URL-REGEX,^http://(.+)\.gvt\d\.com/edgedl
-AND,((DOMAIN-KEYWORD,download),(DOMAIN-SUFFIX,mediafire.com))
-AND,((DOMAIN-KEYWORD,ftp),(DOMAIN-SUFFIX,debian.org))
-AND,((DOMAIN-KEYWORD,ftp),(DOMAIN-SUFFIX,freebsd.org))
-AND,((DOMAIN-KEYWORD,s3),(DOMAIN-SUFFIX,backblazeb2.com))
-AND,((DOMAIN-KEYWORD,cdn-),(DOMAIN-SUFFIX,comaps.app))
-AND,((DOMAIN-KEYWORD,cdn-),(DOMAIN-SUFFIX,comaps.tech))
-AND,((DOMAIN-KEYWORD,cdn-),(DOMAIN-SUFFIX,organicmaps.app))
-AND,((DOMAIN-KEYWORD,dl-),(DOMAIN-SUFFIX,mypikpak.com))

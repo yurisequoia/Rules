@@ -1,4 +1,4 @@
-# Last Update: 2026-12-10 19:10:07 CST
+# Last Update: 2026-12-11 15:09:53 CST
 # Total Rules: 879
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,3.cn
@@ -875,7 +875,7 @@ DOMAIN,cdnstatic.tencentcs.com
 DOMAIN-SUFFIX,kingsoft-office-service.com
 DOMAIN,challenges.cloudflare-cn.com
 DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
+DOMAIN-WILDCARD,qhimgs?.com
 USER-AGENT,%E4%BC%98%E9%85%B7*
 USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
 USER-AGENT,TeslaMap
-DOMAIN-KEYWORD,qhimgs

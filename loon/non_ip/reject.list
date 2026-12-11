@@ -1,5 +1,5 @@
-# Last Update: 2026-12-10 19:10:07 CST
-# Total Rules: 376
+# Last Update: 2026-12-11 15:09:53 CST
+# Total Rules: 377
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,data
 DOMAIN-SUFFIX,api.bz
@@ -308,6 +308,21 @@ DOMAIN-KEYWORD,mon.zijieapi.com
 DOMAIN-KEYWORD,pangolin-sdk-toutiao
 DOMAIN-KEYWORD,httpdns.gslb.yy.com
 DOMAIN-KEYWORD,httpdns-v6.gslb.yy.com
+DOMAIN-WILDCARD,info.*.aleragroup.com
+DOMAIN-WILDCARD,f-log*.grammarly.io
+DOMAIN-WILDCARD,*.ad.*.prod.hosts.ooklaserver.net
+DOMAIN-WILDCARD,adv0*.msa.cdn.mediaset.net
+DOMAIN-WILDCARD,v*.thenewstack.io
+DOMAIN-WILDCARD,beacons*.gvt?.com
+DOMAIN-WILDCARD,*-pcdn-*.biliapi.net
+DOMAIN-WILDCARD,tracking.*.miui.com
+DOMAIN-WILDCARD,*.tracking.*.miui.com
+DOMAIN-WILDCARD,ads-*.xhscdn.com
+DOMAIN-WILDCARD,ads-*.tiktok.com
+DOMAIN-WILDCARD,mon-*.byteoversea.com
+DOMAIN-WILDCARD,pixel*.adswizz.com
+DOMAIN-WILDCARD,log*-normal-*.tiktokv.com
+DOMAIN-WILDCARD,analytics-*.aasaam.com
 URL-REGEX,/igd\.xml
 URL-REGEX,/\d+/resolve
 URL-REGEX,/\d+/sign_d
@@ -362,17 +377,3 @@ IP-CIDR6,2402:db40:5100:1011::5/128,no-resolve
 IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve
 IP-CIDR6,240e:928:1400:10::25/128,no-resolve
 IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve
-AND,((DOMAIN-KEYWORD,info),(DOMAIN-SUFFIX,aleragroup.com))
-AND,((DOMAIN-KEYWORD,f-log),(DOMAIN-SUFFIX,grammarly.io))
-AND,((DOMAIN-KEYWORD,ad),(DOMAIN-SUFFIX,prod.hosts.ooklaserver.net))
-AND,((DOMAIN-KEYWORD,adv0),(DOMAIN-SUFFIX,msa.cdn.mediaset.net))
-AND,((DOMAIN-KEYWORD,v),(DOMAIN-SUFFIX,thenewstack.io))
-AND,((DOMAIN-KEYWORD,beacons),(DOMAIN-KEYWORD,gvt))
-AND,((DOMAIN-KEYWORD,-pcdn-),(DOMAIN-SUFFIX,biliapi.net))
-AND,((DOMAIN-KEYWORD,tracking),(DOMAIN-SUFFIX,miui.com))
-AND,((DOMAIN-KEYWORD,ads-),(DOMAIN-SUFFIX,xhscdn.com))
-AND,((DOMAIN-KEYWORD,ads-),(DOMAIN-SUFFIX,tiktok.com))
-AND,((DOMAIN-KEYWORD,mon-),(DOMAIN-SUFFIX,byteoversea.com))
-AND,((DOMAIN-KEYWORD,pixel),(DOMAIN-SUFFIX,adswizz.com))
-AND,((DOMAIN-KEYWORD,log),(DOMAIN-KEYWORD,-normal-),(DOMAIN-SUFFIX,tiktokv.com))
-AND,((DOMAIN-KEYWORD,analytics-),(DOMAIN-SUFFIX,aasaam.com))
