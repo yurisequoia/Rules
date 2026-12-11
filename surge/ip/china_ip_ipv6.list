@@ -1,6 +1,5 @@
-# Last Update: 2026-12-11 15:19:56 CST
-# Total Rules: 1293
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# Last Update: 2026-12-11 15:43:59 CST
+# Total Rules: 1292
 IP-CIDR6,2001:250::/30
 IP-CIDR6,2001:254::/33
 IP-CIDR6,2001:255::/32
