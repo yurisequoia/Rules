@@ -5,7 +5,7 @@ on:
     branches: ["master"]
   workflow_dispatch:
   schedule:
-    - cron: "0 23 * * *" # 北京时间次日 07:00
+    - cron: "34 23 * * *" # 北京时间次日 07:34
 
 jobs:
   build:
