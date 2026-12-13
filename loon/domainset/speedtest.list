@@ -1,5 +1,5 @@
-# Last Update: 2026-12-12 16:45:47 CST
-# Total Rules: 3562
+# Last Update: 2026-12-13 18:11:39 CST
+# Total Rules: 3563
 DOMAIN-SUFFIX,fast.com
 DOMAIN,fastme.ir
 DOMAIN-SUFFIX,nperf.net
@@ -239,6 +239,7 @@ DOMAIN,speedbng.n-tel.in
 DOMAIN,speedkle.htspl.in
 DOMAIN,speedmum.n-tel.in
 DOMAIN,speedtest.23m.com
+DOMAIN,speedtest.4all.it
 DOMAIN,speedtest.4isp.it
 DOMAIN,speedtest.asvt.ru
 DOMAIN,speedtest.bgsi.io
