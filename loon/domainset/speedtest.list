@@ -1,5 +1,5 @@
-# Last Update: 2026-12-16 00:58:03 CST
-# Total Rules: 3564
+# Last Update: 2026-12-16 18:16:26 CST
+# Total Rules: 3565
 DOMAIN-SUFFIX,fast.com
 DOMAIN,fastme.ir
 DOMAIN-SUFFIX,nperf.net
@@ -1260,6 +1260,7 @@ DOMAIN,speedtest.micron21.com
 DOMAIN-SUFFIX,speedtest.mire.sfr.net
 DOMAIN,speedtest.mismenet.net
 DOMAIN,speedtest.mixam.com.br
+DOMAIN,speedtest.moklav.co.jp
 DOMAIN,speedtest.net360.cloud
 DOMAIN,speedtest.netflash.net
 DOMAIN,speedtest.netzwerge.de
