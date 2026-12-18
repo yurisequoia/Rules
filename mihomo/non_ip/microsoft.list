@@ -1,4 +1,4 @@
-# Last Update: 2026-12-11 15:43:59 CST
+# Last Update: 2026-12-18 10:37:59 CST
 # Total Rules: 83
 DOMAIN-SUFFIX,aka.ms
 DOMAIN-SUFFIX,gfx.ms
@@ -81,5 +81,5 @@ DOMAIN-SUFFIX,skypeforbusiness.com
 DOMAIN-SUFFIX,powershellgallery.com
 DOMAIN-SUFFIX,yammerusercontent.com
 DOMAIN-KEYWORD,1drv
-DOMAIN-KEYWORD,microsoft
 DOMAIN-KEYWORD,hotmail
+DOMAIN-KEYWORD,microsoft
