@@ -1,5 +1,5 @@
-# Last Update: 2026-12-18 10:37:59 CST
-# Total Rules: 60
+# Last Update: 2026-12-24 11:37:00 CST
+# Total Rules: 61
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,ai.com
@@ -52,6 +52,7 @@ DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN,bridge.claudeusercontent.com
 DOMAIN,server.self-serve.windsurf.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
