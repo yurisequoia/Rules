@@ -1,5 +1,5 @@
-# Last Update: 2026-12-11 15:43:59 CST
-# Total Rules: 4703
+# Last Update: 2026-12-25 11:18:42 CST
+# Total Rules: 4704
 DOMAIN,0x0.st
 DOMAIN,eep.io
 DOMAIN-SUFFIX,esm.sh
@@ -1129,6 +1129,7 @@ DOMAIN,cdn.arduino.cc
 DOMAIN,cdn.builder.io
 DOMAIN,cdn.candid.org
 DOMAIN,cdn.channel.io
+DOMAIN,cdn.cnstrc.com
 DOMAIN,cdn.concert.io
 DOMAIN-SUFFIX,cdn.cwinfo.net
 DOMAIN,cdn.cxense.com
